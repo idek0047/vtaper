@@ -1,0 +1,31 @@
+{
+  "name": "V-taper training log",
+  "short_name": "V-taper",
+  "description": "52-week V-taper plan: log reps and RIR, get weight suggestions.",
+  "start_url": "./#train",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10233f",
+  "theme_color": "#10233f",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
